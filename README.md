@@ -2,10 +2,15 @@
 
 👥 Integrantes
 Vinicius Xavier Fontes 106533
+
 Raphael Neves Carvalho 106624
+
 Matheus Rocha Benicio 106449
+
 Samuel Estevão Sales Cerqueira 106310
+
 Erlan Santos de Souza 109981
+
 
 🎯 Tema
 API de gerenciamento de clientes para pequenas empresas.
